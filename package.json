@@ -2,7 +2,7 @@
   "name": "rent-resilience",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.3.4",
+  "packageManager": "pnpm@12.15.0",
   "scripts": {
     "lint": "oxlint",
     "lint:rules:test": "node --experimental-strip-types tools/oxlint/anti-slop/rent/rules/no-oversized-comments.test.ts && node --experimental-strip-types tools/oxlint/anti-slop/rent/rules/no-float-money.test.ts && node --experimental-strip-types tools/oxlint/anti-slop/rent/rules/no-weak-randomness.test.ts && node --experimental-strip-types tools/oxlint/anti-slop/rent/rules/no-slop-prose.test.ts",
@@ -18,5 +18,8 @@
     "markdownlint-cli2": "^0.23.2",
     "oxlint": "1.80.0",
     "wrangler": "4.130.0"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }
